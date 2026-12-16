@@ -1,0 +1,253 @@
+body {
+    height: 100vh;
+    margin: 0%;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    min-height: 100vh;
+    font-family: 'Open Sans';
+}
+
+.esquerda img {
+    height: 52px;
+    width: 52px;
+    margin-top: 21px;
+}
+
+.esquerda {
+    background-color: #123F3C;
+}
+
+.esquerda .slogan {
+    font-size: 10px;
+    margin-top: -20px;
+    font-size: 7px;
+}
+
+.esquerda .slogan,.esquerda .logo, .esquerda .saudacao {
+    margin-left: 50px;
+}
+
+.esquerda .logo {
+    font-size: 20px;
+    color: #f4f6fc;
+}
+
+.esquerda .texto h2 {
+    font-weight: 400;
+    margin-top: 1px;
+    margin-bottom: 4px;
+    color: #f4f6fc;
+}
+
+.esquerda .texto {
+    margin-top: 60px;
+    font-size: 20px;
+   
+}
+
+.esquerda .descricao {
+    margin-top: 50px;
+}
+
+.esquerda p {
+    font-size: 13px;
+    color: #B7D8CE;
+}
+
+/*DIREITA*/
+
+.direita {
+    background-color: #f4f6fc;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+.direita .login {
+    position: absolute;
+    right: 40px;
+    top: 40px;
+    margin: 0;
+    font-size: 10px;
+}
+
+.direita h1 {
+    font-size: 20px;
+    color: #123F3C;
+}
+
+.direita .seletor {
+    display: flex;
+    position:relative;
+    width: 620px;
+    height: 40px;
+    padding: 5px;
+    background-color: #dbdedb;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.direita .seletor .seletor_fundo {
+    position: absolute;
+    width: calc(50% - 5px);
+    height: 40px;
+    border-radius: 10px;
+    left: 5px;
+    top: 5px;
+    background-color: #f4f6fc;
+    z-index: 0;
+    transition: transform 0.6s ease;
+    box-shadow: 0px 3px 8px rgba(0,0,0,0.30);
+}
+
+.direita .seletor .op_paciente,
+.direita .seletor .op_psicologo {
+    flex: 1;
+    padding: 15px;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    position: relative;
+    z-index: 1;
+    color: #74837b;
+    transition: color 0.6s ease;
+}
+
+.direita .op_paciente {
+    color: #216654;
+}
+
+.direita .op_psicologo {
+    color: #74837b
+}
+
+.direita .proximo {
+    width: 630px;
+    height: 60px;
+    border: none;
+    border-radius: 8px;
+    background-color: #123F3C;
+    cursor: pointer;
+    margin-top: 5px;
+    margin-left: 5px;
+    color:#f4f6fc;
+    padding: 0 1em;
+}
+
+.direita .proximo:hover {
+    background-color: #216654;
+}
+
+.direita .termos_de_uso,
+.senha {
+    font-size: 10px;
+}
+
+.direita .termos_de_uso input[type="checkbox"] {
+    width: 16px;
+    height: 16px; 
+    padding: 0;
+    margin: 0 5px 0 0;
+    vertical-align: middle;
+    accent-color: #216654;
+}
+
+.logo {
+    display: flex;
+    gap: 10px;
+}
+
+img {
+    width: 80px;
+    height: 80px;
+    margin-top: 2px;
+}
+
+.grupo_nome {
+    position: relative;
+    margin-left: 5px;
+    margin-top: 5px
+}
+
+label {
+    background-color: transparent;
+    color: #74837b;
+    padding: 0 5px;
+    position: absolute;
+    transform: translateY(-50%);
+    top: 50%;
+    left: 1em;
+    pointer-events: none;
+    transition: .3s;
+}
+
+input {
+    color: #74837b;
+    border: 1px solid #a4b8aa;
+    background-color: transparent;
+    border-radius: 8px;
+    width: 600px;
+    height: 40px;
+    padding: 0 1em;
+    outline: none;
+}
+
+/*animacao do input nome*/
+
+input:focus~label,
+input:valid~label {
+    top: 0;
+    background-color: #f4f6fc;
+    font-size: 0.7rem;
+}
+
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus {
+    -webkit-text-fill-color: #123F3C;
+    -webkit-box-shadow: 0 0 0 1000px #f4f6fc inset;
+}
+
+.grupo_cpf {
+    position: relative;
+    margin-left: 5px;
+    margin-top: 15px;
+}
+
+.grupo_senha {
+    position: relative;
+    width: 634px;
+    margin-left: 5px;
+    margin-top: 15px
+}
+
+.grupo_senha input {
+    box-sizing: border-box;
+    width: 100%;
+}
+
+.grupo_senha .mostrar_senha {
+    position: absolute;
+    right: 15px;
+    top: 20px;
+    transform: translateY(-50%);
+    padding: 0;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    z-index: 2;
+}
+
+p {
+    color: #74837b;
+    margin-left: 5px;
+    margin-top: 5px;
+}
+
+
+.saudacao {
+    font-size:25px;
+    margin-top: 50px;
+}

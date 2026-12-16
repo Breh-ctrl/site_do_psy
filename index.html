@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Psytech</title>
+    <script src="script.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Alice&family=Black+Ops+One&family=DM+Serif+Text:ital@0;1&family=DynaPuff:wght@400..700&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Press+Start+2P&family=Quattrocento:wght@400;700&family=Rubik+Pixels&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="esquerda">
+    <div class="logo">
+        <h1>PsyTech</h1>
+        <img src="assets/logo_nova_grande_dnv.png" alt="logo do psy">
+    </div>
+    <p class="slogan">CONEXÕES QUE CUIDAM</p>
+    <div class="saudacao">
+        <p>SEU ESPAÇO DE ACOLHIMENTO</p>
+        <div class="texto">
+            <h2>Cuidar da mente </h2>
+            <h2>começa com um</h2>
+            <h2> <span style="color: #C7E4B4">primeiro passo.</span></h2>
+        </div>
+        <div class="descricao">
+            <p>Um lugar para aproximar pessoas,</p>
+            <p>conectar profissionais e dar espaço</p>
+            <p>ao que você sente.</p>
+        </div>
+    </div>
+</div>
+
+<div class="direita">
+    <p class="login">
+        <span style="color:#a4b8aa;">Já tem uma conta?</span>
+        <a href="ficha_paciente.html" style="color:#123F3C">Entrar</a>
+    </p>
+    <h1>Crie sua conta</h1>
+    <p>Como você deseja usar o PsyTech?</p>
+    <div class="seletor">
+        <span class="seletor_fundo"></span>
+        <button type="button" class="op_paciente">sou paciente</button>
+        <button type="button" class="op_psicologo">sou psicólogo(a)</button>
+    </div>
+    <div class="formulario">
+        <div class="campos">
+            <div class="grupo_nome">
+                <input type="text" required id="nome">
+                <label for="nome">Nome</label>
+            </div>
+
+            <div class="grupo_cpf">
+                <input type="text" required id="cpf">
+                <label for="cpf">CPF ou CRP</label>
+            </div>
+
+            <div class="grupo_senha">
+                <input type="password" required id="senha">
+                <button type="button" class="mostrar_senha">
+                    <i class="bi bi-eye"></i>
+                </button>
+                <label for="senha">Senha</label>
+            </div>
+            <p class="senha">Esqueci minha senha</p>
+            <div class="termos_de_uso"> 
+                <p>
+                    <input type="checkbox" id="aceitar">
+                    Li e concordo com os 
+                    <a href="ficha_paciente.html" style="color: #123F3C;">Termos de Uso</a> e a
+                </p>
+                <p>
+                    <a href="ficha_paciente.html" style="color:#123F3C;">Poítica de Privacidade.</a>
+                </p>
+            </div>
+            
+            <button  class="proximo" onclick="window.location.href='ficha_paciente.html'">Próximo ➜</button>
+        </div>
+    </div>
+</div>
+</body>
+</html>
